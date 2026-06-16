@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Research"
+  short_description: "加密項目硬核盡調與價格結構"
+  default_prompt: "使用 $crypto-research 產出一份拒絕炒作、數據支持，並區分基本面與價格結構的加密項目調查報告。"
