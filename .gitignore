@@ -1,0 +1,19 @@
+# OS/editor noise
+.DS_Store
+*.swp
+Thumbs.db
+
+# Env/secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+credentials.json
+
+# Dependencies/build
+node_modules/
+dist/
+build/
+*.log
